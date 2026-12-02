@@ -13,7 +13,6 @@ An unsupervised machine learning project that groups mall customers into distinc
 - [Results: Customer Segments](#-results-customer-segments)
 - [Installation & Usage](#-installation--usage)
 - [Tech Stack](#-tech-stack)
-- [Future Improvements](#-future-improvements)
 - [Contributing](#-contributing)
 - [Author](#-author)
 
@@ -65,8 +64,6 @@ Customer-Segmentation-Project/
 4. **Model training** – fit `KMeans(n_clusters=5, init='k-means++')`.
 5. **Visualisation** – scatter plot of the five clusters with their centroids.
 
-K = 5 is also supported by the silhouette score, which peaks at **≈ 0.55** for five clusters.
-
 ## 🎯 Results: Customer Segments
 
 The model finds five clear customer groups:
@@ -79,7 +76,7 @@ The model finds five clear customer groups:
 | **Careful Rich** | High (~88k) | Low (~17) | ~35 | Personalised offers to convert them into big spenders |
 | **Budget Conscious** | Low (~26k) | Low (~21) | ~23 | Low-cost deals, value bundles |
 
-\*Approximate counts from a run with `random_state=42`. Cluster numbering (Cluster 1–5) can change between runs, but the groups themselves stay the same.
+\*Approximate counts. Cluster numbering (Cluster 1–5) can change between runs, but the groups themselves stay the same.
 
 ## ⚙️ Installation & Usage
 
@@ -119,24 +116,13 @@ Run all cells from top to bottom. Make sure `Mall_Customers.csv` is inside the `
 - **Machine learning:** Scikit-learn (K-Means)
 - **Environment:** Jupyter Notebook
 
-## 🚀 Future Improvements
-
-- [ ] Add feature scaling and include **Age** (3-D clustering)
-- [ ] Compare K-Means with Hierarchical Clustering and DBSCAN
-- [ ] Validate K using Silhouette and Davies-Bouldin scores
-- [ ] Save the trained model with `joblib` for reuse
-- [ ] Build a **Streamlit** web app to predict a new customer's segment
-- [ ] Add per-segment profile charts (age, gender mix)
-
 ## 🤝 Contributing
 
 Contributions, issues and feature requests are welcome. Feel free to fork the repo and open a pull request.
 
 ## 👤 Author
 
-**Your Name**
-GitHub: [@your-username](https://github.com/your-username)
-LinkedIn: [your-profile](https://www.linkedin.com/in/your-profile)
+ByteAmey
 
 ---
 
